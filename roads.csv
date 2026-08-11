@@ -1,0 +1,16 @@
+from,to,distance_m,surface
+START,A,90,舗装
+START,D,70,舗装
+START,F,95,軽い凹凸
+A,B,80,舗装
+A,D,75,軽い凹凸
+B,C,90,舗装
+B,D,105,砂利
+C,E,70,舗装
+C,GOAL,105,舗装
+D,E,75,悪路
+D,F,65,砂利
+E,G,80,軽い凹凸
+E,GOAL,85,砂利
+F,G,95,舗装
+G,GOAL,75,舗装
